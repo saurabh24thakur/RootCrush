@@ -1,0 +1,12 @@
+{
+  "name": "rootcrush",
+  "private": true,
+  "packageManager": "npm@10.9.2",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "npm --prefix client run build"
+  }
+}
